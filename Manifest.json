@@ -1,0 +1,8 @@
+{
+  "name": "SPEAR Match Support Claim",
+  "description": "Auto claim Support Needed in matches",
+  "authors": [{ "name": "SPEAR" }],
+  "main": "index.js",
+  "hash": "d1411e528de117cedb776bff8f042b5efef9f2fe83fae9f2ca12fc5e4fc6edf1",
+  "vendetta": { "icon": "ic_message_edit" }
+}
