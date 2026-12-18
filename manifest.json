@@ -1,8 +1,14 @@
 {
-  "name": "SPEAR Match Support Claim",
+  "name": "D4NTES Match Support Claim",
   "description": "Auto claim Support Needed in matches",
-  "authors": [{ "name": "SPEAR" }],
+  "authors": [
+    {
+      "name": "D4NTES"
+    }
+  ],
   "main": "index.js",
-  "hash": "d1411e528de117cedb776bff8f042b5efef9f2fe83fae9f2ca12fc5e4fc6edf1",
-  "vendetta": { "icon": "ic_message_edit" }
+  "hash": "c2e5d472c94bf93a1c21e62f8f663708d3bd556ceb345ff76a5284f0455aafb4",
+  "vendetta": {
+    "icon": "ic_message_edit"
+  }
 }
