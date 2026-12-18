@@ -1,10 +1,10 @@
 (() => {
     /*
-     * SPEAR Match Support Claim — Android (Revenge / Vendetta-compatible plugin)
+     * D4NTES Match Support Claim — Android (Revenge / Vendetta-compatible plugin)
      * FF manager posts "Support · Needed" in a Match -> press its Claim button at once -> open that message.
      */
     const TARGET_GUILD_ID = "1376614588342341742";
-    const TAG = "[SPEAR Support]";
+    const TAG = "[D4NTES Support]";
 
     const { metro, ui, plugin, storage: vdStorage, logger } = vendetta;
     const { findByProps, findByStoreName, common } = metro;
@@ -211,7 +211,7 @@
             label, subLabel: sub, value: !!storage[key], onValueChange: v => { storage[key] = v; }
         });
         return h(ReactNative.ScrollView, { style: { flex: 1 } },
-            h(FormSection, { title: "SPEAR Match Support Claim" },
+            h(FormSection, { title: "D4NTES Match Support Claim" },
                 sw("autoJump", "Auto Jump", "Open the Match when Support · Needed appears"),
                 sw("autoClaim", "Auto Claim", "Press Claim on that Support · Needed message"),
                 sw("vibrate", "Vibrate", "Vibrate when a support call arrives"),
@@ -229,7 +229,7 @@
             soundReady = prepareSound();
             soundReady.catch(e => { soundReady = null; log("sound prepare failed", e); });
             log("started; RestAPI:", !!RestAPI);
-            if (!RestAPI) toast("SPEAR Support: RestAPI ma tl9atch, Claim ma ghadich ykhdem");
+            if (!RestAPI) toast("D4NTES Support: RestAPI ma tl9atch, Claim ma ghadich ykhdem");
         },
         onUnload() {
             FluxDispatcher.unsubscribe("MESSAGE_CREATE", onMessageCreate);
